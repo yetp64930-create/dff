@@ -54,14 +54,17 @@
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 100px;
+  scroll-padding-top: 84px;
   font-family: var(--font-sans);
   color: var(--text-main);
   background-color: #ffffff;
   -webkit-font-smoothing: antialiased;
+  width: 100%;
+  overflow-x: hidden;
 }
 
 body {
+  width: 100%;
   min-height: 100vh;
   display: flex;
   flex-direction: column;
@@ -69,6 +72,11 @@ body {
   background-color: #ffffff;
   color: var(--text-main);
   line-height: 1.6;
+}
+
+main {
+  width: 100%;
+  overflow-x: clip;
 }
 
 a {
@@ -360,25 +368,13 @@ textarea {
   white-space: nowrap;
 }
 
-.header-cta-text-short {
-  display: none;
-}
-
 @media (max-width: 580px) {
-  .header-cta-text-full {
-    display: none;
-  }
-
-  .header-cta-text-short {
-    display: inline;
+  .brand-name-title {
+    font-size: 18px;
   }
 
   .brand-tagline {
-    display: none;
-  }
-
-  .brand-name-title {
-    font-size: 18px;
+    font-size: 8.5px;
   }
 }
 
@@ -419,6 +415,23 @@ textarea {
   display: none;
   font-size: 24px;
   color: var(--navy);
+  padding: 6px;
+  border-radius: 8px;
+}
+
+.mobile-nav-panel {
+  max-width: 1240px;
+  margin: 8px auto 0;
+  background: rgba(255, 255, 255, 0.98);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-lg);
+  padding: 16px 20px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
 }
 
 /* ==========================================================================
@@ -430,10 +443,8 @@ textarea {
   color: #ffffff;
   position: relative;
   overflow: hidden;
-  padding: 85px 0 65px;
-  margin-top: -82px;
-  /* Pull behind floating navbar */
-  padding-top: 135px;
+  padding: 72px 0 65px;
+  margin-top: 0;
 }
 
 .hero-ambient-grid {
@@ -830,7 +841,7 @@ textarea {
 
 @media (max-width: 580px) {
   .student-results-top-bar {
-    padding: 14px 0 12px;
+    padding: 18px 0 16px;
   }
 
   .results-top-intro {
@@ -1082,6 +1093,11 @@ textarea {
     padding: 16px;
   }
 
+  .compact-service-details {
+    min-width: 0;
+    width: 100%;
+  }
+
   .compact-service-media {
     width: 80px;
     height: 80px;
@@ -1090,6 +1106,10 @@ textarea {
   .compact-service-fee-wrap {
     text-align: left;
     width: 100%;
+  }
+
+  .compact-service-fee {
+    white-space: normal;
   }
 
   .compact-service-action {
@@ -2510,12 +2530,46 @@ textarea {
 }
 
 @media (max-width: 768px) {
+  .wrap {
+    padding: 0 16px;
+    max-width: 100%;
+  }
+
+  .navbar-wrapper {
+    top: 0;
+    padding: 0;
+    width: 100%;
+  }
+
+  .navbar {
+    border-radius: 0;
+    border-left: none;
+    border-right: none;
+    border-top: none;
+    padding: 0 16px;
+    height: 60px;
+    max-width: 100%;
+  }
+
+  .mobile-nav-panel {
+    margin: 0;
+    border-radius: 0 0 14px 14px;
+    border-left: none;
+    border-right: none;
+  }
+
   .nav-links {
     display: none;
   }
 
   .menu-toggle-btn {
-    display: block;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .hero-section {
+    padding: 44px 0 48px;
   }
 
   .hero-visual-col {
@@ -2525,6 +2579,22 @@ textarea {
   .hero-engineer-card {
     display: none;
     /* Keep clean on small mobile */
+  }
+
+  .consultation-card {
+    padding: 24px 18px;
+  }
+
+  .section-services,
+  .section-how,
+  .section-resources,
+  .section-faq {
+    padding: 52px 0;
+  }
+
+  .cta-banner-box {
+    padding: 28px 18px;
+    border-radius: var(--radius-md);
   }
 
   .services-grid,
@@ -2546,12 +2616,31 @@ textarea {
     padding-bottom: 0;
   }
 
+  .section-head {
+    margin: 0 auto 28px;
+  }
+
   .testimonial-slide-card {
-    padding: 30px 20px;
+    padding: 24px 16px;
+  }
+
+  .testimonial-quote {
+    font-size: 14.5px;
+    line-height: 1.6;
   }
 
   .carousel-nav-btn {
     display: none;
+  }
+
+  .floating-action-group {
+    right: 14px;
+    bottom: 14px;
+  }
+
+  .float-wa-btn {
+    padding: 10px 16px;
+    font-size: 13px;
   }
 
   .footer-grid {

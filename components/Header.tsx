@@ -2,7 +2,7 @@
 
 import { useState } from 'react';
 import { site, whatsappLink } from '@/lib/site';
-import { ShieldCheck, MessageCircle, Menu, X, ArrowUpRight } from 'lucide-react';
+import { ShieldCheck, MessageCircle, Menu, X } from 'lucide-react';
 
 export function Header() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -39,29 +39,14 @@ export function Header() {
           ))}
         </div>
 
-        {/* WhatsApp Consultation Action Button */}
-        <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
-          <a
-            href={whatsappLink('Hello SafetyHelp, I would like to book a free consultation.')}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="btn btn-emerald header-cta-btn"
-          >
-            <MessageCircle size={16} fill="currentColor" />
-            <span className="header-cta-text-full">Get Free Consultation</span>
-            <span className="header-cta-text-short">Consult</span>
-            <ArrowUpRight size={15} />
-          </a>
-
-          {/* Mobile Menu Hamburger */}
-          <button
-            className="menu-toggle-btn"
-            onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-            aria-label={mobileMenuOpen ? 'Close navigation menu' : 'Open navigation menu'}
-          >
-            {mobileMenuOpen ? <X size={26} /> : <Menu size={26} />}
-          </button>
-        </div>
+        {/* Mobile Menu Hamburger */}
+        <button
+          className="menu-toggle-btn"
+          onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
+          aria-label={mobileMenuOpen ? 'Close navigation menu' : 'Open navigation menu'}
+        >
+          {mobileMenuOpen ? <X size={26} /> : <Menu size={26} />}
+        </button>
       </nav>
 
       {/* Mobile Menu Dropdown Panel */}
@@ -72,7 +57,7 @@ export function Header() {
               key={item.label}
               href={item.href}
               className="nav-link"
-              style={{ fontSize: 16, padding: '6px 0' }}
+              style={{ fontSize: 16, padding: '8px 0' }}
               onClick={() => setMobileMenuOpen(false)}
             >
               {item.label}

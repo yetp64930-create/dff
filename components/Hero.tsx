@@ -14,7 +14,6 @@ import {
   Layers,
   Lock,
   ArrowRight,
-  HardHat,
   Sparkles,
 } from 'lucide-react';
 
@@ -99,31 +98,8 @@ export function Hero() {
           </div>
         </div>
 
-        {/* Right Column: Existing Workplace Photo + Clean White Consultation Card */}
+        {/* Right Column: Clean White Consultation Card */}
         <div className="hero-visual-col">
-          {/* Engineer Profile Card with Safety Badge */}
-          <div className="hero-engineer-card">
-            <div className="engineer-image-wrapper">
-              <img
-                src="/images/hero-engineer.jpg"
-                alt="NEBOSH Qualified Safety Mentor"
-                className="engineer-img"
-                width={340}
-                height={420}
-              />
-              <div className="engineer-overlay-gradient" />
-
-              {/* Floating "Safer People • Safer Workplaces" Badge */}
-              <div className="engineer-floating-badge">
-                <HardHat size={16} className="badge-icon-helmet" />
-                <div>
-                  <strong>Safer People</strong>
-                  <span>Safer Workplaces</span>
-                </div>
-              </div>
-            </div>
-          </div>
-
           {/* Clean White Consultation Card with Subtle Blue Border */}
           <div className="consultation-card" id="consultation-form">
             <span className="card-badge-top">FREE CONSULTATION</span>

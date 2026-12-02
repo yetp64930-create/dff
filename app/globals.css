@@ -482,8 +482,8 @@ textarea {
 
 .hero-container {
   display: grid;
-  grid-template-columns: 1.05fr 1.15fr;
-  gap: 36px;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 48px;
   align-items: center;
   position: relative;
   z-index: 10;
@@ -582,11 +582,13 @@ textarea {
   flex-wrap: wrap;
 }
 
-/* Right Visual Column (Engineer Visual + Form Card) */
+/* Right Visual Column (Consultation Form Card) */
 .hero-visual-col {
   display: grid;
-  grid-template-columns: 0.88fr 1.12fr;
-  gap: 20px;
+  grid-template-columns: 1fr;
+  width: 100%;
+  max-width: 460px;
+  justify-self: end;
   align-items: center;
 }
 
@@ -1116,15 +1118,11 @@ textarea {
 }
 
 .fee-currency-label {
-  font-size: 10px;
-  font-weight: 800;
-  letter-spacing: 0.5px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
   color: #087FE4;
-  background: rgba(8, 127, 228, 0.12);
-  padding: 2px 6px;
-  border-radius: 4px;
-  text-transform: uppercase;
-  align-self: center;
+  text-transform: lowercase;
 }
 
 .fee-amount-value {
@@ -2534,11 +2532,13 @@ textarea {
 @media (max-width: 1100px) {
   .hero-container {
     grid-template-columns: 1fr;
-    gap: 40px;
+    gap: 32px;
   }
 
   .hero-visual-col {
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 1fr;
+    max-width: 100%;
+    justify-self: stretch;
   }
 
   .cta-banner-box {

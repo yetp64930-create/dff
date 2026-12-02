@@ -49,16 +49,16 @@ export function Services() {
                 <p className="compact-service-sentence">{item.sentence}</p>
               </div>
 
-              {/* Aligned Price / Offer Pill */}
+              {/* Aligned Price / Offer Pill: Only 14,999 pkr */}
               <div className="compact-service-fee-wrap">
                 <div className="compact-service-fee">
                   {item.pricePrefix && (
                     <span className="fee-prefix-word">{item.pricePrefix}</span>
                   )}
+                  <span className="fee-amount-value">{item.priceValue}</span>
                   {item.currency && (
                     <span className="fee-currency-label">{item.currency}</span>
                   )}
-                  <span className="fee-amount-value">{item.priceValue}</span>
                 </div>
               </div>
 

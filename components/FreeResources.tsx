@@ -4,9 +4,9 @@ import { FileText, BookOpen, CheckSquare, Lightbulb, Download, ArrowUpRight } fr
 
 export function FreeResources() {
   const iconMap: Record<string, any> = {
-    'ig1-samples': FileText,
+    'gic1-samples': FileText,
     'command-words': BookOpen,
-    'ig2-checklist': CheckSquare,
+    'gic2-checklist': CheckSquare,
     'interview-tips': Lightbulb,
   };
 
@@ -70,7 +70,7 @@ export function FreeResources() {
                 </div>
 
                 <a
-                  href={whatsappLink(`Hello SafetyScript, I would like to request the free PDF: "${item.title}". Please send it to me on WhatsApp!`)}
+                  href={whatsappLink(`Hello SafetyHelp, I would like to request the free PDF: "${item.title}". Please send it to me on WhatsApp!`)}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="resource-btn"

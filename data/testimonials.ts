@@ -23,9 +23,9 @@ export const testimonials: TestimonialItem[] = [
     color: '#0284c7', // Sky Blue
     gradient: 'linear-gradient(135deg, #0284c7 0%, #0369a1 100%)',
     rating: 5,
-    course: 'IG1 Paper Support & IG2',
+    course: 'GIC1 Paper Support & GIC2',
     feedback:
-      'The IG1 paper support was excellent. The explanation of command words and mock questions really helped me pass on my first attempt. Highly recommended!',
+      'The GIC1 paper support was excellent. The explanation of command words and mock questions really helped me pass on my first attempt. Highly recommended!',
   },
   {
     id: 'muhammad-asif',
@@ -37,7 +37,7 @@ export const testimonials: TestimonialItem[] = [
     color: '#f97316', // Orange
     gradient: 'linear-gradient(135deg, #f97316 0%, #ea580c 100%)',
     rating: 5,
-    course: 'Closing Interview Guidance',
+    course: 'NEBOSH Closing Interview Guidance',
     feedback:
       'I was very anxious about the closing interview, but the mock session gave me the confidence to explain my exam submission clearly. Passed smoothly!',
   },
@@ -51,9 +51,9 @@ export const testimonials: TestimonialItem[] = [
     color: '#10b981', // Emerald
     gradient: 'linear-gradient(135deg, #10b981 0%, #059669 100%)',
     rating: 5,
-    course: 'IG2 Report Support',
+    course: 'GIC2 Report Support',
     feedback:
-      'The IG2 feedback was spot on. They helped me organize the hazard identification and hierarchy of controls according to NEBOSH marking criteria.',
+      'The GIC2 feedback was spot on. They helped me organize the hazard identification and hierarchy of controls according to NEBOSH marking criteria.',
   },
   {
     id: 'kamran-ali',

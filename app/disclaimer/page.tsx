@@ -6,8 +6,8 @@ import Link from 'next/link';
 import { site } from '@/lib/site';
 
 export const metadata = {
-  title: `Disclaimer | ${site.name}`,
-  description: 'Independent mentorship disclaimer and trademark notice for SafetyScript.',
+  title: 'Disclaimer',
+  description: 'Independent mentorship disclaimer and trademark notice for SafetyHelp.',
 };
 
 export default function DisclaimerPage() {
@@ -35,14 +35,14 @@ export default function DisclaimerPage() {
             <section>
               <h2 style={{ fontSize: 19, fontWeight: 800, color: 'var(--navy)', marginBottom: 8 }}>1. Non-Affiliation Notice</h2>
               <p>
-                <strong>SafetyScript</strong> is an independent academic mentorship, coaching, and student support service. We are <strong>not affiliated with, associated with, endorsed by, or accredited by NEBOSH</strong> (The National Examination Board in Occupational Safety and Health) or any official Learning Partner, unless explicitly stated.
+                <strong>SafetyHelp</strong> is an independent academic mentorship, coaching, and student support service. We are <strong>not affiliated with, associated with, endorsed by, or accredited by NEBOSH</strong> (The National Examination Board in Occupational Safety and Health) or any official Learning Partner, unless explicitly stated.
               </p>
             </section>
 
             <section>
               <h2 style={{ fontSize: 19, fontWeight: 800, color: 'var(--navy)', marginBottom: 8 }}>2. Trademark Acknowledgment</h2>
               <p>
-                &quot;NEBOSH&quot;, &quot;NEBOSH IGC&quot;, &quot;IG1&quot;, &quot;IG2&quot;, and related trademarks are the registered intellectual property of the National Examination Board in Occupational Safety and Health. Reference to these terms on this website is solely for descriptive educational purposes to indicate the subject matter of our tutoring services.
+                &quot;NEBOSH&quot;, &quot;NEBOSH IGC&quot;, &quot;GIC1&quot;, &quot;GIC2&quot;, and related trademarks are the registered intellectual property of the National Examination Board in Occupational Safety and Health. Reference to these terms on this website is solely for descriptive educational purposes to indicate the subject matter of our tutoring services.
               </p>
             </section>
 

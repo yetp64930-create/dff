@@ -1,10 +1,10 @@
 import { Header } from '@/components/Header';
+import { StudentResults } from '@/components/StudentResults';
+import { Testimonials } from '@/components/Testimonials';
 import { Hero } from '@/components/Hero';
 import { Services } from '@/components/Services';
 import { Process } from '@/components/Process';
 import { FreeResources } from '@/components/FreeResources';
-import { PricingPackages } from '@/components/PricingPackages';
-import { Testimonials } from '@/components/Testimonials';
 import { FAQ } from '@/components/FAQ';
 import { CallToAction } from '@/components/CallToAction';
 import { Footer } from '@/components/Footer';
@@ -13,27 +13,27 @@ import { Interactive } from '@/components/Interactive';
 export default function Home() {
   return (
     <>
-      {/* 1. Modern Glassmorphism Sticky Navbar */}
+      {/* 1. Header (Navbar) */}
       <Header />
 
       <main>
-        {/* 2. Hero Section with Consultation Form & Trust Metrics Bar */}
+        {/* 2. Student Results (Compact Metrics Strip) */}
+        <StudentResults />
+
+        {/* 3. Student Reviews (Testimonials) */}
+        <Testimonials />
+
+        {/* 4. Existing Hero Section */}
         <Hero />
 
-        {/* 3. Three Modern Interactive Service Cards */}
+        {/* 5. Our Services (Four Services in One Vertical Column) */}
         <Services />
 
-        {/* 4. Animated Four-Step Process Timeline */}
+        {/* 6. Animated Four-Step Process Timeline */}
         <Process />
 
-        {/* 5. Free Learning Resources Interactive Section */}
+        {/* 7. Free Learning Resources Interactive Section */}
         <FreeResources />
-
-        {/* 6. Pricing & Support Packages Section */}
-        <PricingPackages />
-
-        {/* 7. Authentic Student Testimonials Carousel */}
-        <Testimonials />
 
         {/* 8. FAQ Accordion Section */}
         <FAQ />
@@ -42,7 +42,7 @@ export default function Home() {
         <CallToAction />
       </main>
 
-      {/* 10. Modern Multi-Column Footer */}
+      {/* Modern Multi-Column Footer */}
       <Footer />
 
       {/* Floating WhatsApp and Live Chat Modal */}

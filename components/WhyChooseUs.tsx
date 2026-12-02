@@ -3,7 +3,7 @@ import { site, whatsappLink } from '@/lib/site';
 const highlights = [
   'Experienced NEBOSH Trainers',
   'Cost-effective Student Pricing',
-  'Comprehensive IG1 & IG2 Support',
+  'Comprehensive GIC1 & GIC2 Support',
   'Closing Interview Guidance (Free with other services)',
   'Clear & Prompt Communication',
   'Dedicated 1-on-1 Guidance Sessions',
@@ -29,7 +29,7 @@ export function WhyChooseUs() {
             <div className="line" style={{ marginTop: 25 }} />
             <div className="line" style={{ width: '80%' }} />
           </div>
-          <div className="stamp">IG1 &nbsp; / &nbsp; IG2 SUPPORT</div>
+          <div className="stamp">GIC1 &nbsp; / &nbsp; GIC2 SUPPORT</div>
         </div>
 
         <div>
@@ -37,7 +37,7 @@ export function WhyChooseUs() {
           <h2>Practical help for your NEBOSH journey.</h2>
           <p>
             Whether preparing your open-book scenario responses, practicing for your closing
-            interview, or finalizing your IG2 workplace risk assessment, our team provides
+            interview, or finalizing your GIC2 workplace risk assessment, our team provides
             step-by-step guidance.
           </p>
           <div className="checks">
@@ -47,7 +47,7 @@ export function WhyChooseUs() {
           </div>
           <a
             className="button blue"
-            href={whatsappLink('Hello SafetyScript, I would like to discuss my requirements.')}
+            href={whatsappLink('Hello SafetyHelp, I would like to discuss my requirements.')}
             target="_blank"
             rel="noopener noreferrer"
           >

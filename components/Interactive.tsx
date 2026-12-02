@@ -11,20 +11,20 @@ export function Interactive() {
   function handleSend(e: React.FormEvent) {
     e.preventDefault();
     if (!chatInput.trim()) return;
-    window.open(whatsappLink(`Hello SafetyScript, ${chatInput}`), '_blank', 'noopener,noreferrer');
+    window.open(whatsappLink(`Hello SafetyHelp, ${chatInput}`), '_blank', 'noopener,noreferrer');
     setChatInput('');
     setChatOpen(false);
   }
 
   return (
     <>
-      {/* Single Consolidated Floating WhatsApp Button (No Duplicates) */}
+      {/* Single Consolidated Floating WhatsApp Button */}
       <div className="floating-action-group">
         <button
           className="float-wa-btn"
           onClick={() => setChatOpen(!chatOpen)}
           aria-expanded={chatOpen}
-          aria-label={chatOpen ? 'Close WhatsApp Advisory Chat' : 'Chat with NEBOSH Advisor on WhatsApp'}
+          aria-label={chatOpen ? 'Close WhatsApp Advisory Chat' : 'Chat with Safety Advisor on WhatsApp'}
         >
           <span className="wa-beacon-ping" />
           {chatOpen ? <X size={20} /> : <MessageCircle size={21} fill="currentColor" />}
@@ -37,7 +37,7 @@ export function Interactive() {
         <div className="chat-drawer" role="dialog" aria-modal="true">
           <div className="chat-drawer-header">
             <div>
-              <strong>SafetyScript Advisory</strong>
+              <strong>SafetyHelp Advisory</strong>
               <small>Online • Typically replies within 5 mins</small>
             </div>
             <button
@@ -51,8 +51,8 @@ export function Interactive() {
 
           <div className="chat-drawer-body">
             <div className="chat-welcome-bubble">
-              Assalam-o-Alaikum! Welcome to SafetyScript. How can our safety mentors help you today?
-              (IG1 Paper Support, IG2 Report Support, or Closing Interview Guidance)?
+              Assalam-o-Alaikum! Welcome to SafetyHelp. How can our safety mentors help you today?
+              (GIC1 Paper Support, GIC2 Report Support, NEBOSH Closing Interview Guidance, or Gulf Style Safety CVs)?
             </div>
 
             <form onSubmit={handleSend}>
@@ -76,7 +76,7 @@ export function Interactive() {
 
             <div className="chat-drawer-footer">
               <a
-                href={whatsappLink('Hello SafetyScript, I would like to chat with an advisor.')}
+                href={whatsappLink('Hello SafetyHelp, I would like to chat with an advisor.')}
                 target="_blank"
                 rel="noopener noreferrer"
               >

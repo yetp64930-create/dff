@@ -11,8 +11,8 @@ export interface ResourceItem {
 
 export const freeResources: ResourceItem[] = [
   {
-    id: 'ig1-samples',
-    title: 'IG1 Sample Questions',
+    id: 'gic1-samples',
+    title: 'GIC1 Sample Questions',
     description: 'Practice real exam scenarios with structured model answers and breakdown of command words.',
     type: 'PDF Document',
     color: '#ef4444', // Red
@@ -31,8 +31,8 @@ export const freeResources: ResourceItem[] = [
     fileHint: 'Guide • 8 Pages',
   },
   {
-    id: 'ig2-checklist',
-    title: 'IG2 Checklist',
+    id: 'gic2-checklist',
+    title: 'GIC2 Checklist',
     description: 'Comprehensive pre-submission checklist to review your risk assessment report before final submission.',
     type: 'Checklist',
     color: '#10b981', // Emerald
@@ -48,7 +48,6 @@ export const freeResources: ResourceItem[] = [
     color: '#f59e0b', // Amber/Yellow
     actionText: 'Request Free PDF',
     badge: 'Must Read',
-    fileHint: 'Tips • 12 Questions',
+    fileHint: 'PDF Checklist',
   },
 ];
-

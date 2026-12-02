@@ -7,13 +7,13 @@ export interface FAQItem {
 export const faqs: FAQItem[] = [
   {
     id: 'faq-1',
-    question: 'What does IG1 Paper Support cover?',
+    question: 'What does GIC1 Paper Support cover?',
     answer:
-      'We provide complete guidance for the NEBOSH IG1 open-book examination (OBE). Our trainers assist you in dissecting scenarios, technical command words, structuring high-scoring answers, and conducting mock paper reviews before submission. Closing Interview Guidance is also included free.',
+      'We provide complete guidance for the NEBOSH GIC1 open-book examination (OBE). Our trainers assist you in dissecting scenarios, technical command words, structuring high-scoring answers, and conducting mock paper reviews before submission. Closing Interview Guidance is also included free.',
   },
   {
     id: 'faq-2',
-    question: 'How does the IG2 Report Support work?',
+    question: 'How does the GIC2 Report Support work?',
     answer:
       'You share your draft workplace risk assessment report with us. Our senior safety mentors review it against official NEBOSH marking criteria, checking hazard identification, risk ratings, prioritization, and the hierarchy of control measures, providing detailed line-by-line feedback. Closing Interview Guidance is also included free.',
   },
@@ -21,7 +21,7 @@ export const faqs: FAQItem[] = [
     id: 'faq-3',
     question: 'Is Closing Interview Guidance really free?',
     answer:
-      'Yes! Closing Interview Guidance is provided 100% free with our IG1 Paper Support or IG2 Report Support packages. We conduct 1-on-1 mock interviews via video call to test your comprehension of your submitted paper, prepare you for examiner questions, and build speaking confidence.',
+      'Yes! Closing Interview Guidance is provided 100% free with our GIC1 Paper Support or GIC2 Report Support packages. We conduct 1-on-1 mock interviews via video call to test your comprehension of your submitted paper, prepare you for examiner questions, and build speaking confidence.',
   },
   {
     id: 'faq-4',

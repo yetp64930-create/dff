@@ -21,14 +21,14 @@ export function Footer() {
             </a>
 
             <p className="footer-desc">
-              Independent NEBOSH study support for IG1 paper support, IG2 report support, and closing interview guidance.
+              Independent NEBOSH study support for GIC1 paper support, GIC2 report support, closing interview guidance, and Gulf style safety CVs.
               Learn. Apply. Succeed.
             </p>
 
             <div className="footer-socials">
               {/* Facebook */}
               <a
-                href={whatsappLink('Hello SafetyScript')}
+                href={whatsappLink('Hello SafetyHelp')}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="social-circle"
@@ -41,7 +41,7 @@ export function Footer() {
 
               {/* Instagram */}
               <a
-                href={whatsappLink('Hello SafetyScript')}
+                href={whatsappLink('Hello SafetyHelp')}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="social-circle"
@@ -54,7 +54,7 @@ export function Footer() {
 
               {/* YouTube */}
               <a
-                href={whatsappLink('Hello SafetyScript')}
+                href={whatsappLink('Hello SafetyHelp')}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="social-circle"
@@ -67,7 +67,7 @@ export function Footer() {
 
               {/* LinkedIn */}
               <a
-                href={whatsappLink('Hello SafetyScript')}
+                href={whatsappLink('Hello SafetyHelp')}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="social-circle"
@@ -98,23 +98,28 @@ export function Footer() {
             <h4>Our Services</h4>
             <ul className="footer-nav-list">
               <li>
-                <a href={whatsappLink('Hello, I am enquiring about IG1 Paper Support.')}>
-                  IG1 Paper Support
+                <a href={whatsappLink('Hello SafetyHelp, I am enquiring about GIC1 Paper Support.')}>
+                  GIC1 Paper Support
                 </a>
               </li>
               <li>
-                <a href={whatsappLink('Hello, I am enquiring about IG2 Report Support.')}>
-                  IG2 Report Support
+                <a href={whatsappLink('Hello SafetyHelp, I am enquiring about GIC2 Report Support.')}>
+                  GIC2 Report Support
                 </a>
               </li>
               <li>
-                <a href={whatsappLink('Hello, I am enquiring about Closing Interview Guidance.')}>
-                  Closing Interview Guidance
+                <a href={whatsappLink('Hello SafetyHelp, I am enquiring about NEBOSH Closing Interview Guidance.')}>
+                  NEBOSH Closing Interview Guidance
                 </a>
               </li>
               <li>
-                <a href={whatsappLink('Hello, I would like to book a Free Consultation.')}>
-                  Free Consultation
+                <a href={whatsappLink('Hello SafetyHelp, I am enquiring about Gulf Style Safety CVs.')}>
+                  Gulf Style Safety CVs
+                </a>
+              </li>
+              <li style={{ marginTop: 6, paddingTop: 6, borderTop: '1px dashed rgba(255,255,255,0.1)' }}>
+                <a href={whatsappLink('Hello SafetyHelp, I would like to book a Free Consultation.')} style={{ color: 'var(--emerald)' }}>
+                  Free Consultation ↗
                 </a>
               </li>
             </ul>
@@ -135,7 +140,7 @@ export function Footer() {
               <li className="footer-contact-item">
                 <Mail size={16} className="contact-icon" />
                 <div>
-                  <a href={`mailto:${site.email}`}>{site.email}</a>
+                  <a href={`mailto:${site.email}`}>Email us</a>
                 </div>
               </li>
               <li className="footer-contact-item">

@@ -25,7 +25,7 @@ export function Header() {
             <ShieldCheck size={22} strokeWidth={2.5} />
           </div>
           <div className="brand-logo-text">
-            <span>{site.name}</span>
+            <span className="brand-name-title">{site.name}</span>
             <span className="brand-tagline">{site.tagline}</span>
           </div>
         </a>
@@ -40,15 +40,16 @@ export function Header() {
         </div>
 
         {/* WhatsApp Consultation Action Button */}
-        <div style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
+        <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
           <a
-            href={whatsappLink('Hello SafetyScript, I would like to book a free consultation.')}
+            href={whatsappLink('Hello SafetyHelp, I would like to book a free consultation.')}
             target="_blank"
             rel="noopener noreferrer"
-            className="btn btn-emerald"
+            className="btn btn-emerald header-cta-btn"
           >
             <MessageCircle size={16} fill="currentColor" />
-            <span>Get Free Consultation</span>
+            <span className="header-cta-text-full">Get Free Consultation</span>
+            <span className="header-cta-text-short">Consult</span>
             <ArrowUpRight size={15} />
           </a>
 
@@ -78,7 +79,7 @@ export function Header() {
             </a>
           ))}
           <a
-            href={whatsappLink('Hello SafetyScript, I would like to book a free consultation.')}
+            href={whatsappLink('Hello SafetyHelp, I would like to book a free consultation.')}
             target="_blank"
             rel="noopener noreferrer"
             className="btn btn-emerald"

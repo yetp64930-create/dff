@@ -40,7 +40,7 @@ export function CallToAction() {
 
             <div className="cta-actions">
               <a
-                href={whatsappLink('Hello SafetyScript, I am ready to get started with NEBOSH support.')}
+                href={whatsappLink('Hello SafetyHelp, I am ready to get started with NEBOSH support.')}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn btn-emerald btn-glow"

@@ -4,7 +4,7 @@ const highlights = [
   'Experienced NEBOSH Trainers',
   'Cost-effective Student Pricing',
   'Comprehensive GIC1 & GIC2 Support',
-  'Closing Interview Guidance (Free with other services)',
+  'Closing Interview Guidance (Free with GIC1 Paper Support)',
   'Clear & Prompt Communication',
   'Dedicated 1-on-1 Guidance Sessions',
 ];
@@ -47,7 +47,7 @@ export function WhyChooseUs() {
           </div>
           <a
             className="button blue"
-            href={whatsappLink('Hello SafetyHelp, I would like to discuss my requirements.')}
+            href={whatsappLink('Hello Safety Help, I would like to discuss my requirements.')}
             target="_blank"
             rel="noopener noreferrer"
           >

@@ -1,5 +1,6 @@
+import Link from 'next/link';
 import { site, whatsappLink } from '@/lib/site';
-import { ShieldCheck, Phone, Mail, Clock } from 'lucide-react';
+import { Phone, Mail, Clock } from 'lucide-react';
 
 export function Footer() {
   const currentYear = new Date().getFullYear();
@@ -10,15 +11,21 @@ export function Footer() {
         <div className="footer-grid">
           {/* Column 1: Brand Info & Socials */}
           <div className="footer-col">
-            <a href="#" className="brand-logo footer-brand">
-              <div className="logo-shield">
-                <ShieldCheck size={22} strokeWidth={2.5} />
+            <Link href="/" className="brand-logo footer-brand">
+              <div className="footer-shield-badge">
+                <img
+                  src="/images/sh-logo.png"
+                  alt="Safety Help SH Logo"
+                  width={30}
+                  height={35}
+                  className="footer-shield-img"
+                />
               </div>
               <div className="brand-logo-text">
                 <span className="brand-title-light">{site.name}</span>
                 <span className="brand-tagline-light">{site.tagline}</span>
               </div>
-            </a>
+            </Link>
 
             <p className="footer-desc">
               Independent NEBOSH study support for GIC1 paper support, GIC2 report support, closing interview guidance, and Gulf style safety CVs.
@@ -28,7 +35,7 @@ export function Footer() {
             <div className="footer-socials">
               {/* Facebook */}
               <a
-                href={whatsappLink('Hello SafetyHelp')}
+                href={whatsappLink('Hello Safety Help')}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="social-circle"
@@ -41,7 +48,7 @@ export function Footer() {
 
               {/* Instagram */}
               <a
-                href={whatsappLink('Hello SafetyHelp')}
+                href={whatsappLink('Hello Safety Help')}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="social-circle"
@@ -54,7 +61,7 @@ export function Footer() {
 
               {/* YouTube */}
               <a
-                href={whatsappLink('Hello SafetyHelp')}
+                href={whatsappLink('Hello Safety Help')}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="social-circle"
@@ -67,7 +74,7 @@ export function Footer() {
 
               {/* LinkedIn */}
               <a
-                href={whatsappLink('Hello SafetyHelp')}
+                href={whatsappLink('Hello Safety Help')}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="social-circle"
@@ -84,12 +91,12 @@ export function Footer() {
           <div className="footer-col">
             <h4>Quick Links</h4>
             <ul className="footer-nav-list">
-              <li><a href="#">Home</a></li>
-              <li><a href="#services">Services</a></li>
-              <li><a href="#resources">Resources</a></li>
-              <li><a href="#how">How It Works</a></li>
-              <li><a href="#reviews">Reviews</a></li>
-              <li><a href="#faq">FAQs</a></li>
+              <li><Link href="/">Home</Link></li>
+              <li><Link href="/#services">Services</Link></li>
+              <li><Link href="/#resources">Resources</Link></li>
+              <li><Link href="/#how">How It Works</Link></li>
+              <li><Link href="/#reviews">Reviews</Link></li>
+              <li><Link href="/#faq">FAQs</Link></li>
             </ul>
           </div>
 
@@ -98,27 +105,27 @@ export function Footer() {
             <h4>Our Services</h4>
             <ul className="footer-nav-list">
               <li>
-                <a href={whatsappLink('Hello SafetyHelp, I am enquiring about GIC1 Paper Support.')}>
+                <a href={whatsappLink('Hello Safety Help, I am enquiring about GIC1 Paper Support.')}>
                   GIC1 Paper Support
                 </a>
               </li>
               <li>
-                <a href={whatsappLink('Hello SafetyHelp, I am enquiring about GIC2 Report Support.')}>
+                <a href={whatsappLink('Hello Safety Help, I am enquiring about GIC2 Report Support.')}>
                   GIC2 Report Support
                 </a>
               </li>
               <li>
-                <a href={whatsappLink('Hello SafetyHelp, I am enquiring about NEBOSH Closing Interview Guidance.')}>
+                <a href={whatsappLink('Hello Safety Help, I am enquiring about NEBOSH Closing Interview Guidance.')}>
                   NEBOSH Closing Interview Guidance
                 </a>
               </li>
               <li>
-                <a href={whatsappLink('Hello SafetyHelp, I am enquiring about Gulf Style Safety CVs.')}>
+                <a href={whatsappLink('Hello Safety Help, I would like to enquire about the Gulf Style Safety CVs service.')}>
                   Gulf Style Safety CVs
                 </a>
               </li>
               <li style={{ marginTop: 6, paddingTop: 6, borderTop: '1px dashed rgba(255,255,255,0.1)' }}>
-                <a href={whatsappLink('Hello SafetyHelp, I would like to book a Free Consultation.')} style={{ color: 'var(--emerald)' }}>
+                <a href={whatsappLink('Hello Safety Help, I would like to book a Free Consultation.')} style={{ color: 'var(--emerald)' }}>
                   Free Consultation ↗
                 </a>
               </li>
@@ -162,11 +169,11 @@ export function Footer() {
             &copy; {currentYear} {site.name}. All rights reserved.
           </div>
           <div className="footer-legal-links">
-            <a href="/privacy-policy">Privacy Policy</a>
+            <Link href="/privacy-policy">Privacy Policy</Link>
             <span className="footer-divider">|</span>
-            <a href="/terms-of-service">Terms of Service</a>
+            <Link href="/terms-of-service">Terms of Service</Link>
             <span className="footer-divider">|</span>
-            <a href="/disclaimer">Disclaimer</a>
+            <Link href="/disclaimer">Disclaimer</Link>
           </div>
         </div>
       </div>

@@ -7,7 +7,7 @@ import { site } from '@/lib/site';
 
 export const metadata = {
   title: 'Terms of Service',
-  description: 'Terms of Service for SafetyHelp independent NEBOSH mentorship and study support.',
+  description: 'Terms of Service for Safety Help independent NEBOSH mentorship and study support.',
 };
 
 export default function TermsOfServicePage() {
@@ -35,21 +35,21 @@ export default function TermsOfServicePage() {
             <section>
               <h2 style={{ fontSize: 19, fontWeight: 800, color: 'var(--navy)', marginBottom: 8 }}>1. Educational Tutoring Nature</h2>
               <p>
-                SafetyHelp provides independent tutoring, concept coaching, exam technique feedback, and closing interview mock simulations. Our services are designed to help students learn, understand marking schemes, and produce their own authentic work.
+                Safety Help provides independent tutoring, concept coaching, exam technique feedback, and closing interview mock simulations. Our services are designed to help students learn, understand marking schemes, and produce their own authentic work.
               </p>
             </section>
 
             <section>
               <h2 style={{ fontSize: 19, fontWeight: 800, color: 'var(--navy)', marginBottom: 8 }}>2. Student Responsibility & Academic Honesty</h2>
               <p>
-                Students are solely responsible for authoring and submitting their own examination papers and risk assessments in strict compliance with NEBOSH academic integrity and malpractice policies. SafetyHelp does not write papers for students.
+                Students are solely responsible for authoring and submitting their own examination papers and risk assessments in strict compliance with NEBOSH academic integrity and malpractice policies. Safety Help does not write papers for students.
               </p>
             </section>
 
             <section>
               <h2 style={{ fontSize: 19, fontWeight: 800, color: 'var(--navy)', marginBottom: 8 }}>3. Pricing & Transparent Terms</h2>
               <p>
-                All pricing is clearly stated upfront on our services section. Closing Interview Guidance is provided 100% free with enrolled services. No hidden charges apply.
+                All pricing is clearly stated upfront on our services section. NEBOSH Closing Interview Guidance is provided 100% free with GIC1 Paper Support. No hidden charges apply.
               </p>
             </section>
 

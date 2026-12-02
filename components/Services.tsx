@@ -6,8 +6,8 @@ export function Services() {
   return (
     <section className="section-services" id="services">
       <div className="wrap">
-        <div className="section-head" style={{ marginBottom: 36 }}>
-          <div className="badge-pill badge-emerald">
+        <div className="section-head" style={{ marginBottom: 40 }}>
+          <div className="badge-pill badge-blue">
             <span className="pulse-dot" />
             <span>Core Expertise</span>
           </div>
@@ -17,46 +17,52 @@ export function Services() {
           </p>
         </div>
 
-        {/* Four compact services arranged in one vertical column */}
+        {/* Four premium service cards in one vertical column */}
         <div className="compact-services-list">
           {services.map((item) => (
             <article className="compact-service-row" key={item.id}>
-              {/* Small Photo with Icon Badge */}
+              {/* Aligned Photo + Icon Badge */}
               <div className="compact-service-media">
                 <img
                   src={item.image}
                   alt={item.title}
                   loading="lazy"
                   className="compact-service-thumb"
-                  width={110}
-                  height={110}
+                  width={120}
+                  height={96}
                 />
                 <div
                   className="compact-icon-badge"
                   style={{ backgroundColor: item.color }}
                   aria-hidden="true"
                 >
-                  {item.iconType === 'book' && <BookOpen size={16} color="#ffffff" />}
-                  {item.iconType === 'report' && <FileCheck2 size={16} color="#ffffff" />}
-                  {item.iconType === 'interview' && <Users size={16} color="#ffffff" />}
-                  {item.iconType === 'document' && <FileText size={16} color="#ffffff" />}
+                  {item.iconType === 'book' && <BookOpen size={15} color="#ffffff" />}
+                  {item.iconType === 'report' && <FileCheck2 size={15} color="#ffffff" />}
+                  {item.iconType === 'interview' && <Users size={15} color="#ffffff" />}
+                  {item.iconType === 'document' && <FileText size={15} color="#ffffff" />}
                 </div>
               </div>
 
-              {/* Service Info: Name & Single Sentence */}
+              {/* Service Name & Sentence */}
               <div className="compact-service-details">
                 <h3 className="compact-service-title">{item.title}</h3>
                 <p className="compact-service-sentence">{item.sentence}</p>
               </div>
 
-              {/* Fee or Offer */}
+              {/* Aligned Price / Offer Pill */}
               <div className="compact-service-fee-wrap">
-                <span className="compact-service-fee" style={{ color: item.color, borderColor: `${item.color}35`, backgroundColor: `${item.color}10` }}>
-                  {item.fee}
-                </span>
+                <div className="compact-service-fee">
+                  {item.pricePrefix && (
+                    <span className="fee-prefix-word">{item.pricePrefix}</span>
+                  )}
+                  {item.currency && (
+                    <span className="fee-currency-label">{item.currency}</span>
+                  )}
+                  <span className="fee-amount-value">{item.priceValue}</span>
+                </div>
               </div>
 
-              {/* Action Enquiry Button */}
+              {/* WhatsApp Enquiry Button */}
               <div className="compact-service-action">
                 <a
                   href={whatsappLink(item.whatsappMessage)}
@@ -65,6 +71,7 @@ export function Services() {
                   className="btn btn-emerald compact-service-btn"
                 >
                   <span>{item.buttonText}</span>
+                  <ArrowUpRight size={15} />
                 </a>
               </div>
             </article>

@@ -7,7 +7,7 @@ import { site } from '@/lib/site';
 
 export const metadata = {
   title: 'Privacy Policy',
-  description: 'Privacy Policy and data protection terms for SafetyHelp NEBOSH study support.',
+  description: 'Privacy Policy and data protection terms for Safety Help NEBOSH study support.',
 };
 
 export default function PrivacyPolicyPage() {
@@ -28,14 +28,14 @@ export default function PrivacyPolicyPage() {
             <h1 style={{ fontSize: 28, fontWeight: 900, color: 'var(--navy)', margin: 0 }}>Privacy Policy</h1>
           </div>
           <p style={{ color: 'var(--text-muted)', fontSize: 14, marginBottom: 30 }}>
-            Last updated: November 2026 • SafetyHelp Student Confidentiality Guarantee
+            Last updated: November 2026 • Safety Help Student Confidentiality Guarantee
           </p>
 
           <div style={{ lineHeight: 1.8, color: '#334155', fontSize: 15, display: 'flex', flexDirection: 'column', gap: 20 }}>
             <section>
               <h2 style={{ fontSize: 19, fontWeight: 800, color: 'var(--navy)', marginBottom: 8 }}>1. Information We Collect</h2>
               <p>
-                When you contact SafetyHelp via WhatsApp or our consultation form, we collect your name, phone number, qualification goal (e.g. GIC1, GIC2, Closing Interview, Gulf CV), and any voluntary exam details you share with your mentor.
+                When you contact Safety Help via WhatsApp or our consultation form, we collect your name, phone number, qualification goal (e.g. GIC1, GIC2, Closing Interview, Gulf CV), and any voluntary exam details you share with your mentor.
               </p>
             </section>
 

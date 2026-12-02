@@ -55,8 +55,9 @@
 html {
   scroll-behavior: smooth;
   scroll-padding-top: 84px;
+  scroll-padding-bottom: 96px;
   font-family: var(--font-sans);
-  color: var(--text-main);
+  color: #101828;
   background-color: #ffffff;
   -webkit-font-smoothing: antialiased;
   width: 100%;
@@ -124,6 +125,17 @@ textarea {
   background: rgba(16, 185, 129, 0.12);
   color: #059669;
   border: 1px solid rgba(16, 185, 129, 0.25);
+}
+
+.badge-blue {
+  background: rgba(8, 127, 228, 0.1);
+  color: #087FE4;
+  border: 1px solid rgba(8, 127, 228, 0.24);
+}
+
+.badge-blue .pulse-dot {
+  background-color: #087FE4;
+  box-shadow: 0 0 8px rgba(8, 127, 228, 0.55);
 }
 
 .badge-dark {
@@ -330,17 +342,32 @@ textarea {
   flex-shrink: 0;
 }
 
-.logo-shield {
-  width: 38px;
-  height: 38px;
+.brand-shield-img {
+  width: 36px;
+  height: 42px;
+  object-fit: contain;
+  display: block;
+  flex-shrink: 0;
+}
+
+.footer-shield-badge {
+  width: 40px;
+  height: 40px;
   border-radius: 10px;
-  background: linear-gradient(135deg, var(--navy) 0%, #1e3a63 100%);
+  background: #ffffff;
   display: flex;
   align-items: center;
   justify-content: center;
-  color: var(--emerald);
-  box-shadow: 0 4px 10px rgba(11, 28, 54, 0.2);
+  padding: 3px;
   flex-shrink: 0;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.22);
+}
+
+.footer-shield-img {
+  width: 28px;
+  height: 33px;
+  object-fit: contain;
+  display: block;
 }
 
 .brand-logo-text {
@@ -354,7 +381,7 @@ textarea {
   font-size: 20px;
   font-weight: 800;
   letter-spacing: -0.5px;
-  color: var(--navy);
+  color: #0E2A47;
   white-space: nowrap;
 }
 
@@ -369,6 +396,11 @@ textarea {
 }
 
 @media (max-width: 580px) {
+  .brand-shield-img {
+    width: 30px;
+    height: 35px;
+  }
+
   .brand-name-title {
     font-size: 18px;
   }
@@ -439,100 +471,90 @@ textarea {
    ========================================================================== */
 
 .hero-section {
-  background: linear-gradient(135deg, #071325 0%, #0c1f3d 48%, #0d284f 100%);
-  color: #ffffff;
+  background: linear-gradient(180deg, #ffffff 0%, #F2F7FD 100%);
+  color: #101828;
   position: relative;
   overflow: hidden;
-  padding: 72px 0 65px;
+  padding: 46px 0 64px;
   margin-top: 0;
-}
-
-.hero-ambient-grid {
-  position: absolute;
-  inset: 0;
-  background-image: radial-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px);
-  background-size: 28px 28px;
-  pointer-events: none;
-}
-
-.hero-glow-1 {
-  position: absolute;
-  top: -150px;
-  right: -80px;
-  width: 580px;
-  height: 580px;
-  background: radial-gradient(circle, rgba(16, 185, 129, 0.18) 0%, rgba(6, 182, 212, 0.08) 50%, transparent 70%);
-  border-radius: 50%;
-  pointer-events: none;
-}
-
-.hero-glow-2 {
-  position: absolute;
-  bottom: -100px;
-  left: -80px;
-  width: 480px;
-  height: 480px;
-  background: radial-gradient(circle, rgba(59, 130, 246, 0.12) 0%, transparent 70%);
-  border-radius: 50%;
-  pointer-events: none;
-}
-
-.particle-network-canvas {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  pointer-events: none;
-  z-index: 1;
-}
-
-.hero-particle-network {
-  opacity: 0.85;
-}
-
-.cta-particle-network {
-  opacity: 0.65;
+  border-bottom: 1px solid rgba(8, 127, 228, 0.14);
 }
 
 .hero-container {
   display: grid;
   grid-template-columns: 1.05fr 1.15fr;
-  gap: 40px;
+  gap: 36px;
   align-items: center;
   position: relative;
   z-index: 10;
 }
 
+.hero-headline-panel {
+  background: #0E2A47;
+  color: #ffffff;
+  border-radius: 18px;
+  padding: 26px 28px;
+  margin-bottom: 20px;
+  border: 1px solid rgba(8, 127, 228, 0.28);
+  box-shadow: 0 14px 32px rgba(14, 42, 71, 0.14);
+}
+
 .hero-content h1 {
-  font-size: clamp(36px, 4.2vw, 56px);
+  font-size: clamp(32px, 3.8vw, 50px);
   font-weight: 800;
   line-height: 1.12;
-  letter-spacing: -1.4px;
-  margin: 16px 0 16px;
+  letter-spacing: -1.2px;
+  margin: 14px 0 14px;
+  color: #ffffff;
 }
 
 .hero-gradient-text {
   color: #34d399;
-  background: linear-gradient(120deg, #34d399 0%, #38bdf8 100%);
+  background: linear-gradient(120deg, #34d399 0%, #10b981 55%, #38bdf8 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
-  text-shadow: 0 0 25px rgba(52, 211, 153, 0.25);
 }
 
 .hero-content p.subtitle {
-  font-size: 16.5px;
-  color: #cbd5e1;
+  font-size: 16px;
+  color: #101828;
   line-height: 1.6;
   max-width: 540px;
-  margin-bottom: 24px;
+  margin-bottom: 22px;
+  font-weight: 500;
+}
+
+.btn-outline-blue {
+  background: #ffffff;
+  color: #0E2A47;
+  border: 1.5px solid rgba(8, 127, 228, 0.35);
+  box-shadow: 0 4px 12px rgba(14, 42, 71, 0.06);
+}
+
+.btn-outline-blue:hover {
+  background: #F2F7FD;
+  border-color: #087FE4;
+  color: #087FE4;
+  transform: translateY(-2px);
+}
+
+.btn-play-icon-blue {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  border: 1.5px solid #087FE4;
+  color: #087FE4;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-left: 2px;
 }
 
 .hero-feature-pills {
   display: flex;
   flex-wrap: wrap;
   gap: 10px;
-  margin-bottom: 32px;
+  margin-top: 22px;
 }
 
 .feature-pill {
@@ -540,23 +562,23 @@ textarea {
   align-items: center;
   gap: 8px;
   padding: 7px 14px;
-  background: rgba(255, 255, 255, 0.06);
-  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: #ffffff;
+  border: 1px solid rgba(8, 127, 228, 0.22);
   border-radius: var(--radius-full);
   font-size: 12.5px;
   font-weight: 600;
-  color: #e2e8f0;
-  backdrop-filter: blur(8px);
+  color: #101828;
+  box-shadow: 0 2px 8px rgba(14, 42, 71, 0.04);
 }
 
 .feature-pill svg {
-  color: #34d399;
+  color: #087FE4;
 }
 
 .hero-actions {
   display: flex;
   align-items: center;
-  gap: 15px;
+  gap: 14px;
   flex-wrap: wrap;
 }
 
@@ -576,25 +598,27 @@ textarea {
 
 .engineer-image-wrapper {
   position: relative;
+  width: 100%;
+  height: 410px;
   border-radius: var(--radius-lg);
   overflow: hidden;
-  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.4);
-  border: 1px solid rgba(255, 255, 255, 0.15);
-  background: #0f2649;
+  box-shadow: 0 18px 40px rgba(14, 42, 71, 0.16);
+  border: 1.5px solid rgba(8, 127, 228, 0.25);
+  background: #0E2A47;
 }
 
 .engineer-img {
   width: 100%;
   height: 100%;
-  max-height: 440px;
   object-fit: cover;
+  object-position: center;
   display: block;
 }
 
 .engineer-overlay-gradient {
   position: absolute;
   inset: 0;
-  background: linear-gradient(to top, rgba(7, 19, 37, 0.8) 0%, transparent 45%);
+  background: linear-gradient(to top, rgba(14, 42, 71, 0.78) 0%, transparent 45%);
 }
 
 .engineer-floating-badge {
@@ -602,15 +626,15 @@ textarea {
   bottom: 16px;
   left: 14px;
   right: 14px;
-  background: rgba(11, 28, 54, 0.9);
+  background: rgba(14, 42, 71, 0.92);
   backdrop-filter: blur(10px);
-  border: 1px solid rgba(52, 211, 153, 0.3);
+  border: 1px solid rgba(8, 127, 228, 0.35);
   border-radius: var(--radius-sm);
   padding: 8px 12px;
   display: flex;
   align-items: center;
   gap: 10px;
-  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
 }
 
 .badge-icon-helmet {
@@ -627,25 +651,25 @@ textarea {
 
 .engineer-floating-badge span {
   font-size: 10px;
-  color: #94a3b8;
+  color: #cbd5e1;
 }
 
-/* Consultation Form Card */
+/* Clean White Consultation Form Card with Subtle Blue Border */
 .consultation-card {
-  background: rgba(15, 38, 73, 0.88);
-  border: 1px solid rgba(255, 255, 255, 0.16);
-  backdrop-filter: blur(20px);
-  -webkit-backdrop-filter: blur(20px);
+  background: #ffffff;
+  border: 1.5px solid rgba(8, 127, 228, 0.24);
   border-radius: var(--radius-lg);
-  padding: 30px 28px;
-  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.5);
+  padding: 28px 26px;
+  box-shadow: 0 18px 42px rgba(14, 42, 71, 0.08);
   position: relative;
+  scroll-margin-bottom: 100px;
 }
 
 .card-badge-top {
   display: inline-block;
-  background: rgba(16, 185, 129, 0.18);
-  color: #34d399;
+  background: rgba(8, 127, 228, 0.1);
+  color: #087FE4;
+  border: 1px solid rgba(8, 127, 228, 0.22);
   font-size: 10.5px;
   font-weight: 800;
   letter-spacing: 1px;
@@ -657,14 +681,14 @@ textarea {
 .consultation-card h3 {
   font-size: 21px;
   font-weight: 800;
-  color: #ffffff;
+  color: #0E2A47;
   margin-bottom: 5px;
   letter-spacing: -0.3px;
 }
 
 .consultation-card p.form-desc {
   font-size: 12.5px;
-  color: #94a3b8;
+  color: #475569;
   margin-bottom: 18px;
   line-height: 1.5;
 }
@@ -675,9 +699,9 @@ textarea {
 
 .form-label {
   display: block;
-  font-size: 11.5px;
+  font-size: 12px;
   font-weight: 700;
-  color: #cbd5e1;
+  color: #101828;
   margin-bottom: 5px;
 }
 
@@ -690,26 +714,26 @@ textarea {
 .input-icon {
   position: absolute;
   left: 14px;
-  color: #64748b;
+  color: #087FE4;
   pointer-events: none;
 }
 
 .form-input {
   width: 100%;
   padding: 12px 14px 12px 42px;
-  background: rgba(255, 255, 255, 0.08);
-  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: #F2F7FD;
+  border: 1.5px solid rgba(8, 127, 228, 0.22);
   border-radius: var(--radius-sm);
-  color: #ffffff;
+  color: #101828;
   font-size: 13.5px;
   transition: all 0.2s ease;
 }
 
 .form-input:focus {
   outline: none;
-  border-color: #34d399;
-  background: rgba(255, 255, 255, 0.13);
-  box-shadow: 0 0 0 3px rgba(52, 211, 153, 0.25);
+  border-color: #087FE4;
+  background: #ffffff;
+  box-shadow: 0 0 0 3px rgba(8, 127, 228, 0.14);
 }
 
 .form-input::placeholder {
@@ -719,22 +743,29 @@ textarea {
 .form-select {
   width: 100%;
   padding: 12px 14px 12px 42px;
-  background: rgba(255, 255, 255, 0.08);
-  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: #F2F7FD;
+  border: 1.5px solid rgba(8, 127, 228, 0.22);
   border-radius: var(--radius-sm);
-  color: #ffffff;
+  color: #101828;
   font-size: 13.5px;
   cursor: pointer;
 }
 
+.form-select:focus {
+  outline: none;
+  border-color: #087FE4;
+  background: #ffffff;
+  box-shadow: 0 0 0 3px rgba(8, 127, 228, 0.14);
+}
+
 .form-select option {
-  background: #0b1c36;
-  color: #ffffff;
+  background: #ffffff;
+  color: #101828;
 }
 
 .form-privacy-note {
   font-size: 11px;
-  color: #94a3b8;
+  color: #475569;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -743,13 +774,13 @@ textarea {
 }
 
 /* ==========================================================================
-   Student Results Top Bar (Immediately Below Header)
+   Student Results Section (Placed After Helpful Resources, Before Reviews)
    ========================================================================== */
 .student-results-top-bar {
-  background: #ffffff;
-  border-bottom: 1px solid var(--border-light);
-  box-shadow: 0 2px 10px rgba(11, 28, 54, 0.04);
-  padding: 24px 0 20px;
+  background: #F2F7FD;
+  border-top: 1px solid rgba(8, 127, 228, 0.14);
+  border-bottom: 1px solid rgba(8, 127, 228, 0.14);
+  padding: 46px 0 42px;
 }
 
 .results-top-intro {
@@ -980,37 +1011,38 @@ textarea {
 .compact-services-list {
   display: flex;
   flex-direction: column;
-  gap: 16px;
-  max-width: 960px;
+  gap: 18px;
+  max-width: 1000px;
   margin: 0 auto;
 }
 
 .compact-service-row {
   display: flex;
   align-items: center;
-  gap: 22px;
+  gap: 24px;
   background: #ffffff;
-  border: 1px solid var(--border-light);
+  border: 1.5px solid rgba(8, 127, 228, 0.2);
   border-radius: var(--radius-md);
-  padding: 16px 22px;
-  box-shadow: 0 4px 16px rgba(11, 28, 54, 0.05);
+  padding: 18px 24px;
+  box-shadow: 0 6px 20px rgba(14, 42, 71, 0.05);
   transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 .compact-service-row:hover {
   transform: translateY(-3px);
-  border-color: rgba(16, 185, 129, 0.5);
-  box-shadow: 0 12px 30px -8px rgba(11, 28, 54, 0.12), 0 0 16px -2px rgba(16, 185, 129, 0.18);
+  border-color: #087FE4;
+  box-shadow: 0 14px 32px -8px rgba(14, 42, 71, 0.12);
 }
 
 .compact-service-media {
   position: relative;
-  width: 96px;
-  height: 96px;
+  width: 116px;
+  height: 92px;
   border-radius: 12px;
   overflow: hidden;
   flex-shrink: 0;
-  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  border: 1px solid rgba(8, 127, 228, 0.18);
+  box-shadow: 0 4px 10px rgba(14, 42, 71, 0.08);
 }
 
 .compact-service-thumb {
@@ -1026,8 +1058,8 @@ textarea {
 
 .compact-icon-badge {
   position: absolute;
-  bottom: 4px;
-  right: 4px;
+  bottom: 5px;
+  right: 5px;
   width: 28px;
   height: 28px;
   border-radius: 6px;
@@ -1044,10 +1076,10 @@ textarea {
 }
 
 .compact-service-title {
-  font-size: 18px;
+  font-size: 18.5px;
   font-weight: 800;
-  color: var(--navy);
-  margin: 0 0 4px;
+  color: #0E2A47;
+  margin: 0 0 5px;
   letter-spacing: -0.2px;
 }
 
@@ -1060,17 +1092,45 @@ textarea {
 
 .compact-service-fee-wrap {
   flex-shrink: 0;
-  text-align: right;
+  min-width: 215px;
+  display: flex;
+  justify-content: flex-end;
 }
 
 .compact-service-fee {
-  display: inline-block;
-  font-size: 13.5px;
-  font-weight: 800;
-  padding: 6px 14px;
-  border-radius: var(--radius-full);
-  border: 1px solid;
+  display: inline-flex;
+  align-items: baseline;
+  gap: 5px;
+  padding: 8px 14px;
+  border-radius: var(--radius-md);
+  border: 1px solid rgba(8, 127, 228, 0.22);
+  background: #F2F7FD;
+  color: #0E2A47;
   white-space: nowrap;
+}
+
+.fee-prefix-word {
+  font-size: 12px;
+  font-weight: 700;
+  color: #475569;
+}
+
+.fee-currency-label {
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  color: #087FE4;
+  background: rgba(8, 127, 228, 0.12);
+  padding: 2px 6px;
+  border-radius: 4px;
+  text-transform: uppercase;
+  align-self: center;
+}
+
+.fee-amount-value {
+  font-size: 15.5px;
+  font-weight: 800;
+  color: #0E2A47;
 }
 
 .compact-service-action {
@@ -1078,19 +1138,19 @@ textarea {
 }
 
 .compact-service-btn {
-  padding: 10px 18px;
+  padding: 11px 18px;
   font-size: 13px;
   font-weight: 700;
   white-space: nowrap;
   box-shadow: var(--shadow-sm);
 }
 
-@media (max-width: 860px) {
+@media (max-width: 960px) {
   .compact-service-row {
     flex-direction: column;
     align-items: flex-start;
     gap: 14px;
-    padding: 16px;
+    padding: 18px;
   }
 
   .compact-service-details {
@@ -1099,17 +1159,20 @@ textarea {
   }
 
   .compact-service-media {
-    width: 80px;
-    height: 80px;
+    width: 100%;
+    max-width: 160px;
+    height: 104px;
   }
 
   .compact-service-fee-wrap {
-    text-align: left;
+    min-width: 0;
+    justify-content: flex-start;
     width: 100%;
   }
 
   .compact-service-fee {
     white-space: normal;
+    flex-wrap: wrap;
   }
 
   .compact-service-action {
@@ -2029,7 +2092,7 @@ textarea {
 }
 
 .cta-banner-box {
-  background: linear-gradient(135deg, #071325 0%, #0c203f 100%);
+  background: #143D65;
   border-radius: var(--radius-lg);
   padding: 48px;
   color: #ffffff;
@@ -2095,9 +2158,10 @@ textarea {
 }
 
 .cta-banner-content p {
-  color: #94a3b8;
-  font-size: 14.5px;
+  color: rgba(255, 255, 255, 0.92);
+  font-size: 15px;
   margin-bottom: 24px;
+  line-height: 1.6;
 }
 
 .cta-actions {
@@ -2146,7 +2210,7 @@ textarea {
 .site-footer {
   background-color: var(--navy-dark);
   color: var(--text-light);
-  padding: 80px 0 30px;
+  padding: 80px 0 88px;
   border-top: 1px solid var(--border-dark);
   position: relative;
 }
@@ -2569,7 +2633,23 @@ textarea {
   }
 
   .hero-section {
-    padding: 44px 0 48px;
+    padding: 24px 0 42px;
+  }
+
+  .hero-headline-panel {
+    padding: 20px 18px;
+    border-radius: 14px;
+    margin-bottom: 16px;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero-actions .btn {
+    width: 100%;
+    justify-content: center;
   }
 
   .hero-visual-col {
@@ -2582,7 +2662,7 @@ textarea {
   }
 
   .consultation-card {
-    padding: 24px 18px;
+    padding: 22px 16px;
   }
 
   .section-services,

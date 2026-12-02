@@ -70,7 +70,7 @@ export function FreeResources() {
                 </div>
 
                 <a
-                  href={whatsappLink(`Hello SafetyHelp, I would like to request the free PDF: "${item.title}". Please send it to me on WhatsApp!`)}
+                  href={whatsappLink(`Hello Safety Help, I would like to request the free PDF: "${item.title}". Please send it to me on WhatsApp!`)}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="resource-btn"

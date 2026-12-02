@@ -1,10 +1,10 @@
 import { Header } from '@/components/Header';
-import { StudentResults } from '@/components/StudentResults';
-import { Testimonials } from '@/components/Testimonials';
 import { Hero } from '@/components/Hero';
 import { Services } from '@/components/Services';
 import { Process } from '@/components/Process';
 import { FreeResources } from '@/components/FreeResources';
+import { StudentResults } from '@/components/StudentResults';
+import { Testimonials } from '@/components/Testimonials';
 import { FAQ } from '@/components/FAQ';
 import { CallToAction } from '@/components/CallToAction';
 import { Footer } from '@/components/Footer';
@@ -17,28 +17,28 @@ export default function Home() {
       <Header />
 
       <main>
-        {/* 2. Student Results (Compact Metrics Strip) */}
-        <StudentResults />
-
-        {/* 3. Student Reviews (Testimonials) */}
-        <Testimonials />
-
-        {/* 4. Existing Hero Section */}
+        {/* 2. Hero Section immediately after Header */}
         <Hero />
 
-        {/* 5. Our Services (Four Services in One Vertical Column) */}
+        {/* 3. Our Services (Four Services in One Vertical Column) */}
         <Services />
 
-        {/* 6. Animated Four-Step Process Timeline */}
+        {/* 4. Animated Four-Step Process Timeline */}
         <Process />
 
-        {/* 7. Free Learning Resources Interactive Section */}
+        {/* 5. Helpful Resources Interactive Section */}
         <FreeResources />
+
+        {/* 6. Verified Student Results (After Helpful Resources) */}
+        <StudentResults />
+
+        {/* 7. What Our Students Say (Before FAQs) */}
+        <Testimonials />
 
         {/* 8. FAQ Accordion Section */}
         <FAQ />
 
-        {/* 9. High-Converting CTA Banner */}
+        {/* 9. Final Consultation CTA Banner */}
         <CallToAction />
       </main>
 

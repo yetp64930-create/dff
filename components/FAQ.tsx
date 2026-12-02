@@ -98,7 +98,7 @@ export function FAQ() {
             </p>
             
             <a
-              href={whatsappLink('Hello SafetyHelp, I have a few questions regarding your NEBOSH mentorship.')}
+              href={whatsappLink('Hello Safety Help, I have a few questions regarding your NEBOSH mentorship.')}
               target="_blank"
               rel="noopener noreferrer"
               className="btn btn-emerald btn-glow"

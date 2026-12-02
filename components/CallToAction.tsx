@@ -1,14 +1,11 @@
 import { whatsappLink } from '@/lib/site';
-import { MessageCircle, Play, CheckCircle2, ArrowRight, Target, Briefcase, Rocket } from 'lucide-react';
-import { ParticleNetwork } from './ParticleNetwork';
+import { MessageCircle, Play, ArrowRight, Target, Briefcase, Rocket } from 'lucide-react';
 
 export function CallToAction() {
   return (
     <section className="section-cta-banner" id="contact">
       <div className="wrap">
         <div className="cta-banner-box">
-          {/* Subtle Dynamic Particle Network */}
-          <ParticleNetwork className="cta-particle-network" particleCount={24} maxDistance={100} />
           {/* Professional HSE Safety Officer Visual Left */}
           <div className="cta-helmet-wrapper">
             <div className="cta-helmet-visual">
@@ -40,7 +37,7 @@ export function CallToAction() {
 
             <div className="cta-actions">
               <a
-                href={whatsappLink('Hello SafetyHelp, I am ready to get started with NEBOSH support.')}
+                href={whatsappLink('Hello Safety Help, I am ready to get started with NEBOSH support.')}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn btn-emerald btn-glow"

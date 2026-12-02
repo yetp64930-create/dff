@@ -7,7 +7,7 @@ import { site } from '@/lib/site';
 
 export const metadata = {
   title: 'Disclaimer',
-  description: 'Independent mentorship disclaimer and trademark notice for SafetyHelp.',
+  description: 'Independent mentorship disclaimer and trademark notice for Safety Help.',
 };
 
 export default function DisclaimerPage() {
@@ -35,7 +35,7 @@ export default function DisclaimerPage() {
             <section>
               <h2 style={{ fontSize: 19, fontWeight: 800, color: 'var(--navy)', marginBottom: 8 }}>1. Non-Affiliation Notice</h2>
               <p>
-                <strong>SafetyHelp</strong> is an independent academic mentorship, coaching, and student support service. We are <strong>not affiliated with, associated with, endorsed by, or accredited by NEBOSH</strong> (The National Examination Board in Occupational Safety and Health) or any official Learning Partner, unless explicitly stated.
+                <strong>Safety Help</strong> is an independent academic mentorship, coaching, and student support service. We are <strong>not affiliated with, associated with, endorsed by, or accredited by NEBOSH</strong> (The National Examination Board in Occupational Safety and Health) or any official Learning Partner, unless explicitly stated.
               </p>
             </section>
 

@@ -1,8 +1,7 @@
 'use client';
 
 import { useState, type FormEvent } from 'react';
-import { site, whatsappLink } from '@/lib/site';
-import { ParticleNetwork } from './ParticleNetwork';
+import { whatsappLink } from '@/lib/site';
 import {
   ShieldCheck,
   UserCheck,
@@ -26,49 +25,62 @@ export function Hero() {
 
   function handleFormSubmit(e: FormEvent) {
     e.preventDefault();
-    const message = `Hello SafetyHelp,\nI would like to request a free consultation:\n• Name: ${name || 'Prospective Student'}\n• WhatsApp: ${phone || 'Not provided'}\n• Selected Support: ${service}`;
+    const message = `Hello Safety Help,\nI would like to request a free consultation:\n• Name: ${name || 'Prospective Student'}\n• WhatsApp: ${phone || 'Not provided'}\n• Selected Support: ${service}`;
     window.open(whatsappLink(message), '_blank', 'noopener,noreferrer');
   }
 
   return (
     <section className="hero-section">
-      {/* Ambient Decorative Background Glows */}
-      <div className="hero-glow-1" aria-hidden="true" />
-      <div className="hero-glow-2" aria-hidden="true" />
-      <div className="hero-ambient-grid" aria-hidden="true" />
-
-      {/* Dynamic Cyan & Emerald Particle Network */}
-      <ParticleNetwork className="hero-particle-network" particleCount={36} maxDistance={120} />
-
       <div className="wrap hero-container">
-        {/* Left Column: Heading, Value Props & CTAs */}
+        {/* Left Column: Simple Navy Headline Panel + Value Props & Primary CTAs (First on Mobile) */}
         <div className="hero-content">
-          {/* Pill Badge */}
-          <div className="badge-pill badge-dark">
-            <span className="pulse-dot" />
-            <ShieldCheck size={14} className="text-emerald" />
-            <span>Independent NEBOSH Study Support</span>
-          </div>
+          {/* Simple Deep Navy Panel behind Headline so Green Accent remains crisp */}
+          <div className="hero-headline-panel">
+            <div className="badge-pill badge-dark">
+              <span className="pulse-dot" />
+              <ShieldCheck size={14} className="text-emerald" />
+              <span>Independent NEBOSH Study Support</span>
+            </div>
 
-          {/* Main Animated Title */}
-          <h1>
-            Master Your <br />
-            <span className="hero-gradient-text">NEBOSH Journey</span> <br />
-            With Confidence
-          </h1>
+            <h1>
+              Master Your <br />
+              <span className="hero-gradient-text">NEBOSH Journey</span> <br />
+              With Confidence
+            </h1>
 
-          {/* Handwritten Accent Sticker */}
-          <div className="handwritten-sticker-wrap">
-            <span className="sticker-handwritten">
-              <Sparkles size={14} />
-              <span>Learn • Apply • Succeed</span>
-              <span className="sticker-arrow">↗</span>
-            </span>
+            <div className="handwritten-sticker-wrap" style={{ marginBottom: 0 }}>
+              <span className="sticker-handwritten">
+                <Sparkles size={14} />
+                <span>Learn • Apply • Succeed</span>
+                <span className="sticker-arrow">↗</span>
+              </span>
+            </div>
           </div>
 
           <p className="subtitle">
             Get expert guidance for your NEBOSH GIC1 paper, GIC2 report and closing interview, or request a Gulf-style safety CV for your next HSE role.
           </p>
+
+          {/* Primary Action Buttons (Above the Consultation Form on Mobile) */}
+          <div className="hero-actions">
+            <a
+              href={whatsappLink('Hello Safety Help, I would like to book a free consultation.')}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn btn-emerald btn-glow"
+            >
+              <MessageCircle size={18} fill="currentColor" />
+              <span>Book Free Consultation</span>
+              <ArrowRight size={16} />
+            </a>
+
+            <a href="#services" className="btn btn-outline-blue">
+              <div className="btn-play-icon-blue">
+                <Play size={12} fill="currentColor" />
+              </div>
+              <span>Explore Services</span>
+            </a>
+          </div>
 
           {/* 3 Value Feature Badges */}
           <div className="hero-feature-pills">
@@ -85,30 +97,9 @@ export function Hero() {
               <span>Fast &amp; Friendly Support</span>
             </div>
           </div>
-
-          {/* Main Action Buttons */}
-          <div className="hero-actions">
-            <a
-              href={whatsappLink('Hello SafetyHelp, I would like to book a free consultation.')}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="btn btn-emerald btn-glow"
-            >
-              <MessageCircle size={18} fill="currentColor" />
-              <span>Book Free Consultation</span>
-              <ArrowRight size={16} />
-            </a>
-
-            <a href="#services" className="btn btn-ghost-light">
-              <div className="btn-play-icon">
-                <Play size={12} fill="currentColor" />
-              </div>
-              <span>Explore Services</span>
-            </a>
-          </div>
         </div>
 
-        {/* Right Column: Engineer Visual + Consultation Card */}
+        {/* Right Column: Existing Workplace Photo + Clean White Consultation Card */}
         <div className="hero-visual-col">
           {/* Engineer Profile Card with Safety Badge */}
           <div className="hero-engineer-card">
@@ -121,7 +112,7 @@ export function Hero() {
                 height={420}
               />
               <div className="engineer-overlay-gradient" />
-              
+
               {/* Floating "Safer People • Safer Workplaces" Badge */}
               <div className="engineer-floating-badge">
                 <HardHat size={16} className="badge-icon-helmet" />
@@ -133,8 +124,8 @@ export function Hero() {
             </div>
           </div>
 
-          {/* High-Converting Consultation Card (Glassmorphism) */}
-          <div className="consultation-card">
+          {/* Clean White Consultation Card with Subtle Blue Border */}
+          <div className="consultation-card" id="consultation-form">
             <span className="card-badge-top">FREE CONSULTATION</span>
             <h3>Get Expert Guidance Today</h3>
             <p className="form-desc">
@@ -143,10 +134,11 @@ export function Hero() {
 
             <form onSubmit={handleFormSubmit}>
               <div className="form-group">
-                <label className="form-label">Your Name</label>
+                <label className="form-label" htmlFor="hero-name">Your Name</label>
                 <div className="input-with-icon">
                   <User size={16} className="input-icon" />
                   <input
+                    id="hero-name"
                     type="text"
                     className="form-input"
                     required
@@ -158,10 +150,11 @@ export function Hero() {
               </div>
 
               <div className="form-group">
-                <label className="form-label">Your WhatsApp Number</label>
+                <label className="form-label" htmlFor="hero-phone">Your WhatsApp Number</label>
                 <div className="input-with-icon">
                   <Phone size={16} className="input-icon" />
                   <input
+                    id="hero-phone"
                     type="tel"
                     className="form-input"
                     required
@@ -173,10 +166,11 @@ export function Hero() {
               </div>
 
               <div className="form-group">
-                <label className="form-label">Select Support Type</label>
+                <label className="form-label" htmlFor="hero-service">Select Support Type</label>
                 <div className="input-with-icon">
                   <Layers size={16} className="input-icon" />
                   <select
+                    id="hero-service"
                     className="form-select"
                     value={service}
                     onChange={(e) => setService(e.target.value)}
@@ -191,7 +185,7 @@ export function Hero() {
 
               <button
                 type="submit"
-                className="btn btn-emerald btn-full-width"
+                className="btn btn-emerald btn-full-width hero-submit-btn"
                 style={{ marginTop: 12 }}
               >
                 <MessageCircle size={16} fill="currentColor" />
